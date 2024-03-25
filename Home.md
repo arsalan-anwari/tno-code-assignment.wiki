@@ -25,6 +25,6 @@ The prototype for each task is defined as follows:
 
 Some expected logic for these tasks can be:
 - Radar Task: Correct data errors using ECC code with sophisticated ECC algorithm.
-- IFF Task: Take the most recent RadarSample and check its data pattern to determine if it is an Enemy. Based on the data pattern generate a random seed.
-- Missle Tasks: Based on a random seed, calculate the probability of a hit. Report `MissleEvent.HIT` or `MissleEvent.MISS`
+- IFF Task: Take the most recent RadarSample and check its data pattern to determine if it is an Enemy. Optionally modify sample data to influence how the random seed is generated based on the data pattern.
+- Missle Tasks: Based on a random seed of the IFF thread, calculate the probability of a hit. Report `MissleEvent.HIT` or `MissleEvent.MISS`
 
